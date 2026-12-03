@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <title>ナチュラル雑貨 自主制作サンプル</title>
+  <rect width="800" height="800" fill="#F1E9DD"/>
+  <circle cx="160" cy="250" r="86" fill="#E7DAC6"/>
+
+  <!-- table -->
+  <rect y="560" width="800" height="240" fill="#D8C5A8"/>
+  <g stroke="#CDB894" stroke-width="3" opacity="0.7" fill="none">
+    <path d="M0 620 C200 610 400 632 800 618"/>
+    <path d="M0 690 C220 680 460 702 800 686"/>
+    <path d="M0 750 C240 742 480 760 800 748"/>
+  </g>
+
+  <!-- tray -->
+  <ellipse cx="400" cy="574" rx="250" ry="12" fill="#39342F" opacity="0.08"/>
+  <rect x="170" y="520" width="460" height="44" rx="16" fill="#B8976F"/>
+  <rect x="190" y="528" width="420" height="16" rx="8" fill="#A6865F"/>
+
+  <!-- candle -->
+  <rect x="230" y="430" width="110" height="92" rx="14" fill="#F8F5F0" stroke="#D9CBB6" stroke-width="3"/>
+  <ellipse cx="285" cy="430" rx="55" ry="8" fill="#EDE3D2"/>
+  <rect x="283" y="418" width="4" height="14" fill="#5A4E43"/>
+  <ellipse cx="285" cy="402" rx="8" ry="16" fill="#E9B76B"/>
+  <ellipse cx="285" cy="404" rx="4" ry="9" fill="#F6DDA8"/>
+
+  <!-- plant pot -->
+  <g fill="#8E9A7B">
+    <ellipse cx="445" cy="395" rx="16" ry="56" transform="rotate(-8 445 450)"/>
+    <ellipse cx="445" cy="395" rx="16" ry="56" transform="rotate(28 445 450)"/>
+    <ellipse cx="445" cy="395" rx="16" ry="56" transform="rotate(-38 445 450)"/>
+    <ellipse cx="445" cy="410" rx="14" ry="44" transform="rotate(58 445 450)" fill="#7C8969"/>
+    <ellipse cx="445" cy="410" rx="14" ry="44" transform="rotate(-62 445 450)" fill="#7C8969"/>
+  </g>
+  <path d="M400 452 H490 L482 522 H408Z" fill="#C9A98A"/>
+  <rect x="396" y="446" width="98" height="12" rx="5" fill="#BA9A7B"/>
+
+  <!-- dried stems bottle -->
+  <g stroke="#8F7F6C" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M558 452 L522 300"/>
+    <path d="M558 452 L546 262"/>
+    <path d="M558 452 L576 252"/>
+    <path d="M558 452 L602 300"/>
+    <path d="M558 452 L560 330"/>
+  </g>
+  <g fill="#D4B98E">
+    <ellipse cx="522" cy="296" rx="9" ry="16"/>
+    <ellipse cx="546" cy="258" rx="9" ry="16"/>
+    <ellipse cx="576" cy="248" rx="9" ry="16"/>
+    <ellipse cx="602" cy="296" rx="9" ry="16"/>
+    <ellipse cx="560" cy="326" rx="8" ry="14"/>
+  </g>
+  <rect x="530" y="450" width="56" height="72" rx="18" fill="#EADFCC"/>
+</svg>

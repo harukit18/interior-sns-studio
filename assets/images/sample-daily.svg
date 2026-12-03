@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <title>生活雑貨 自主制作サンプル</title>
+  <rect width="800" height="800" fill="#EAE1D5"/>
+  <circle cx="620" cy="190" r="90" fill="#F3ECE2" opacity="0.8"/>
+
+  <!-- table + mat -->
+  <rect y="520" width="800" height="280" fill="#D9CBB6"/>
+  <rect x="110" y="590" width="580" height="170" rx="10" fill="#F3ECE2"/>
+  <g stroke="#E3D8CA" stroke-width="3">
+    <path d="M110 625 H690"/><path d="M110 660 H690"/><path d="M110 695 H690"/><path d="M110 730 H690"/>
+  </g>
+
+  <!-- jug -->
+  <ellipse cx="340" cy="548" rx="64" ry="10" fill="#39342F" opacity="0.09"/>
+  <path d="M296 548 V430 C296 395 316 380 316 360 V348 H364 V360 C364 380 384 395 384 430 V548Z" fill="#D8C9B5"/>
+  <rect x="310" y="340" width="60" height="14" rx="6" fill="#C9B9A5"/>
+  <path d="M384 400 q44 0 44 46 q0 40 -44 40" fill="none" stroke="#D8C9B5" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- plate with napkin -->
+  <ellipse cx="450" cy="688" rx="140" ry="12" fill="#39342F" opacity="0.07"/>
+  <ellipse cx="450" cy="668" rx="140" ry="36" fill="#FBF8F2" stroke="#D9CBB6" stroke-width="3"/>
+  <ellipse cx="450" cy="668" rx="96" ry="22" fill="#F1EADF"/>
+  <path d="M410 660 L490 650 L500 676 L420 686Z" fill="#E3D6C4"/>
+
+  <!-- mug -->
+  <ellipse cx="200" cy="640" rx="64" ry="10" fill="#39342F" opacity="0.09"/>
+  <path d="M146 520 H254 V600 a27 27 0 0 1 -27 27 H173 a27 27 0 0 1 -27 -27Z" fill="#E8DED1" stroke="#D3C5B2" stroke-width="2"/>
+  <ellipse cx="200" cy="521" rx="54" ry="11" fill="#7A6350"/>
+  <path d="M254 545 q46 0 46 36 q0 32 -44 32" fill="none" stroke="#E8DED1" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- glass -->
+  <ellipse cx="640" cy="648" rx="50" ry="9" fill="#39342F" opacity="0.09"/>
+  <path d="M594 470 H686 L674 640 H606Z" fill="#FFFFFF" fill-opacity="0.55" stroke="#CFC2AF" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M599 540 H681 L674 640 H606Z" fill="#D9E3E3" fill-opacity="0.6"/>
+</svg>

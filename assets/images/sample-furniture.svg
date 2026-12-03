@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <title>シンプル家具 自主制作サンプル</title>
+  <rect width="800" height="800" fill="#EDE6DC"/>
+  <rect y="600" width="800" height="200" fill="#DDD1C0"/>
+  <rect y="597" width="800" height="6" fill="#CFC1AE"/>
+  <polygon points="430,600 700,600 770,800 350,800" fill="#FFFFFF" opacity="0.2"/>
+  <path d="M120 597 V250 a150 150 0 0 1 300 0 V597" fill="#F3EEE6" opacity="0.55"/>
+
+  <!-- stool -->
+  <ellipse cx="270" cy="608" rx="135" ry="14" fill="#39342F" opacity="0.08"/>
+  <g stroke-linecap="round" fill="none">
+    <path d="M235 440 L222 598" stroke="#A38460" stroke-width="16"/>
+    <path d="M305 440 L318 598" stroke="#A38460" stroke-width="16"/>
+    <path d="M200 428 L168 598" stroke="#8F6F4C" stroke-width="18"/>
+    <path d="M340 428 L372 598" stroke="#8F6F4C" stroke-width="18"/>
+  </g>
+  <ellipse cx="270" cy="416" rx="110" ry="24" fill="#BC9E78"/>
+  <rect x="160" y="380" width="220" height="36" fill="#BC9E78"/>
+  <ellipse cx="270" cy="380" rx="110" ry="24" fill="#D5B992"/>
+  <ellipse cx="270" cy="378" rx="80" ry="15" fill="#DCC3A0"/>
+
+  <!-- side table -->
+  <ellipse cx="560" cy="598" rx="82" ry="12" fill="#39342F" opacity="0.08"/>
+  <rect x="548" y="420" width="24" height="170" fill="#A89B8B"/>
+  <ellipse cx="560" cy="590" rx="70" ry="14" fill="#A89B8B"/>
+  <ellipse cx="560" cy="414" rx="100" ry="22" fill="#CFC2AF"/>
+  <rect x="460" y="396" width="200" height="18" fill="#CFC2AF"/>
+  <ellipse cx="560" cy="396" rx="100" ry="22" fill="#F3EEE6"/>
+
+  <!-- books & vase -->
+  <rect x="505" y="372" width="90" height="14" fill="#B9A68E"/>
+  <rect x="512" y="358" width="76" height="14" fill="#E8DED1"/>
+  <rect x="610" y="326" width="34" height="74" rx="15" fill="#D8C9B5"/>
+  <path d="M627 328 L620 270" stroke="#8F7F6C" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="620" cy="262" rx="8" ry="14" fill="#C9B9A5"/>
+</svg>
